@@ -3,14 +3,14 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "alora"
+name = "auto-lora"
 version = "0.1.0"
 description = "Automated Hyperparameter Optimization Platform for Efficient LLM Fine-Tuning"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [
-    {name = "Alora Team"},
+    {name = "shrey1720"},
 ]
 keywords = ["llm", "lora", "fine-tuning", "hyperparameter-optimization", "peft"]
 classifiers = [
@@ -64,14 +64,14 @@ wandb = [
 ]
 
 [project.scripts]
-alora = "alora.cli.app:cli"
+auto-lora = "auto_lora.cli.app:cli"
 
 [project.urls]
-Homepage = "https://github.com/alora/alora"
-Repository = "https://github.com/alora/alora"
+Homepage = "https://github.com/shrey1720/auto-lora"
+Repository = "https://github.com/shrey1720/auto-lora"
 
 [tool.setuptools.packages.find]
-include = ["alora*"]
+include = ["auto_lora*"]
 
 [tool.ruff]
 target-version = "py310"

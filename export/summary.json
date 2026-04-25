@@ -1,7 +1,7 @@
 {
   "run_id": "run_20260425_121350_debc62",
   "model_name": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
-  "dataset_path": "/home/shrey/Alora/datasets/sample_faq.json",
+  "dataset_path": "/home/shrey/Auto-LoRA/datasets/sample_faq.json",
   "strategy": "qlora",
   "preset": null,
   "status": "completed",

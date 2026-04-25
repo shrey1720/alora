@@ -2,7 +2,7 @@
 
 import pytest
 from click.testing import CliRunner
-from alora.cli.app import cli
+from auto_lora.cli.app import cli
 
 runner = CliRunner()
 
@@ -16,7 +16,7 @@ class TestCLI:
     def test_help(self):
         result = runner.invoke(cli, ["--help"])
         assert result.exit_code == 0
-        assert "Alora" in result.output
+        assert "Auto-LoRA" in result.output
 
     def test_doctor(self):
         result = runner.invoke(cli, ["doctor"])
@@ -32,7 +32,7 @@ class TestCLI:
             assert Path("logs").exists()
             assert Path("datasets").exists()
             assert Path("configs").exists()
-            assert Path("alora.db").exists()
+            assert Path("auto_lora.db").exists()
 
     def test_runs_list_empty(self, tmp_path):
         with runner.isolated_filesystem(temp_dir=tmp_path):

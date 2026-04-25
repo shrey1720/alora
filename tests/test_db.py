@@ -2,7 +2,7 @@
 
 import pytest
 from pathlib import Path
-from alora.db.store import RunStore
+from auto_lora.db.store import RunStore
 
 
 @pytest.fixture

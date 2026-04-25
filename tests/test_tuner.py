@@ -1,8 +1,8 @@
 """Tests for tuner search space."""
 
 import pytest
-from alora.core.config import HardwareProfile, SearchSpaceConfig
-from alora.tuner.search_space import build_search_space
+from auto_lora.core.config import HardwareProfile, SearchSpaceConfig
+from auto_lora.tuner.search_space import build_search_space
 
 
 class TestBuildSearchSpace:

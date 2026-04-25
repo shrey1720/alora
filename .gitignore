@@ -19,7 +19,7 @@ env/
 *.swp
 *.swo
 
-# Alora outputs
+# Auto-LoRA outputs
 outputs/
 logs/
 *.db

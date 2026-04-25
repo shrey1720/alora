@@ -1,0 +1,26 @@
+# Auto-LoRA Configuration
+# See: auto_lora train --help for all options
+
+# Model settings
+model_name: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+
+# Training settings
+max_trials: 10
+max_hours: 4.0
+epochs: 3
+batch_size: 4
+learning_rate: 0.0002
+max_seq_length: 512
+
+# LoRA defaults
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+
+# Output
+output_dir: "outputs"
+seed: 42
+
+# Optional integrations
+# use_wandb: false
+# wandb_project: "auto_lora"
