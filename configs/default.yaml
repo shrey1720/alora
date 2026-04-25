@@ -1,0 +1,38 @@
+# Alora Default Configuration
+# This file serves as a template for project-level configurations.
+
+# Model settings
+model_name: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+
+# Training defaults (can be overridden by presets or CLI options)
+max_trials: 10
+max_hours: 4.0
+epochs: 3
+batch_size: 4
+learning_rate: 0.0002
+max_seq_length: 512
+warmup_ratio: 0.03
+gradient_accumulation_steps: 4
+fp16: true
+bf16: false
+
+# LoRA defaults
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules: ["q_proj", "v_proj"]
+
+# Dataset settings
+val_split: 0.1
+seed: 42
+
+# Output and Logging
+output_dir: "outputs"
+logging_steps: 10
+save_steps: 100
+eval_steps: 50
+verbose: false
+
+# Experiment Tracking
+use_wandb: false
+wandb_project: "alora"
