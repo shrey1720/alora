@@ -43,3 +43,6 @@ htmlcov/
 
 # Documents
 *.docx
+
+# Cache
+unsloth_compiled_cache/
