@@ -1,8 +1,8 @@
 """Tests for hardware analyzer."""
 
 import pytest
-from auto_lora.core.config import HardwareProfile, TrainingStrategy
-from auto_lora.hardware.analyzer import (
+from ellora.core.config import HardwareProfile, TrainingStrategy
+from ellora.hardware.analyzer import (
     check_system_health,
     detect_hardware,
     estimate_memory,

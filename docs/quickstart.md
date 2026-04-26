@@ -1,6 +1,6 @@
 # Quickstart Guide
 
-This guide will help you get up and running with **Auto-LoRA** in just a few minutes.
+This guide will help you get up and running with **Ellora** in just a few minutes.
 
 ## 1. Prerequisites
 
@@ -13,8 +13,8 @@ This guide will help you get up and running with **Auto-LoRA** in just a few min
 Clone the repository and install in editable mode:
 
 ```bash
-git clone https://github.com/shrey1720/auto-lora.git
-cd auto-lora
+git clone https://github.com/shrey1720/ellora.git
+cd ellora
 pip install -e ".[dev]"
 ```
 
@@ -23,14 +23,14 @@ If you have an NVIDIA GPU, install **Unsloth** to get 2x–5x faster training an
 ```bash
 pip install unsloth xformers
 ```
-Auto-LoRA will automatically detect Unsloth and use it for supported models (Llama, Mistral, Gemma, Phi, etc.).
+Ellora will automatically detect Unsloth and use it for supported models (Llama, Mistral, Gemma, Phi, etc.).
 
 ## 3. System Check
 
 Run the `doctor` command to ensure your environment is correctly configured:
 
 ```bash
-auto-lora doctor
+ellora doctor
 ```
 
 This will check your GPU, VRAM, and all required dependencies.
@@ -40,7 +40,7 @@ This will check your GPU, VRAM, and all required dependencies.
 Initialize the local project structure:
 
 ```bash
-auto-lora init
+ellora init
 ```
 
 This creates the following directories and files:
@@ -48,7 +48,7 @@ This creates the following directories and files:
 - `outputs/`: Training artifacts will be saved here.
 - `logs/`: System and run logs.
 - `configs/`: Default configuration files.
-- `auto_lora.db`: SQLite database for tracking runs.
+- `ellora.db`: SQLite database for tracking runs.
 
 ## 5. Prepare Your Dataset
 
@@ -69,7 +69,7 @@ Place a JSON or JSONL file in the `datasets/` folder. The simplest format is the
 Launch the automated tuning and training process:
 
 ```bash
-auto-lora train --model TinyLlama/TinyLlama-1.1B-Chat-v1.0 --data datasets/your_data.json --max-trials 5
+ellora train --model TinyLlama/TinyLlama-1.1B-Chat-v1.0 --data datasets/your_data.json --max-trials 5
 ```
 
 ### Key Parameters:
@@ -77,26 +77,27 @@ auto-lora train --model TinyLlama/TinyLlama-1.1B-Chat-v1.0 --data datasets/your_
 - `--data`: Path to your dataset.
 - `--max-trials`: Number of hyperparameter combinations to test.
 - `--preset`: Use a preset like `chatbot` or `coding` for specialized tasks.
+- `--continue-best-epochs`: After tuning, continue training the best trial for N extra epochs (safe carry-forward mode).
 
 ## 7. Review Results
 
 List all runs:
 ```bash
-auto-lora runs list
+ellora runs list
 ```
 
 Show details for a specific run:
 ```bash
-auto-lora runs show <run_id>
+ellora runs show <run_id>
 ```
 
 Generate a visual HTML report:
 ```bash
-auto-lora report --run <run_id>
+ellora report --run <run_id>
 ```
 
 ```bash
-auto-lora export --run <run_id> --output ./my_final_adapter
+ellora export --run <run_id> --output ./my_final_adapter
 ```
 
 ## 9. Scientific Benchmarking
@@ -104,10 +105,10 @@ To validate your model for academic or professional use, run the scientific benc
 
 ```bash
 # Basic performance check (TPS, VRAM)
-auto-lora benchmark --run <run_id>
+ellora benchmark --run <run_id>
 
 # Accuracy check (ROUGE-L) against gold references
-auto-lora benchmark --run <run_id> --references ground_truth.txt
+ellora benchmark --run <run_id> --references ground_truth.txt
 ```
 
 This generates a **Technical Profile** dashboard showing:

@@ -1,7 +1,7 @@
 """Tests for metrics scoring."""
 
 import pytest
-from auto_lora.metrics.scorer import compute_score, rank_trials
+from ellora.metrics.scorer import compute_score, rank_trials
 
 
 class TestComputeScore:

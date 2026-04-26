@@ -1,4 +1,4 @@
-# Auto-LoRA Default Configuration
+# Ellora Default Configuration
 # This file serves as a template for project-level configurations.
 
 # Model settings
@@ -35,4 +35,4 @@ verbose: false
 
 # Experiment Tracking
 use_wandb: false
-wandb_project: "auto_lora"
+wandb_project: "ellora"

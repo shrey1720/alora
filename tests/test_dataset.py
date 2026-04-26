@@ -6,10 +6,10 @@ from pathlib import Path
 
 import pytest
 
-from auto_lora.core.config import DatasetFormat, DatasetReport
-from auto_lora.dataset.loader import detect_format, load_dataset, get_dataset_columns
-from auto_lora.dataset.validator import validate_dataset
-from auto_lora.dataset.formatter import format_for_training, split_dataset
+from ellora.core.config import DatasetFormat, DatasetReport
+from ellora.dataset.loader import detect_format, load_dataset, get_dataset_columns
+from ellora.dataset.validator import validate_dataset
+from ellora.dataset.formatter import format_for_training, split_dataset
 
 
 # ─── Fixtures ────────────────────────────────────────────────────

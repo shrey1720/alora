@@ -1,1 +1,1 @@
-"""Auto-LoRA test suite."""
+"""Ellora test suite."""

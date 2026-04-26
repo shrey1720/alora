@@ -3,8 +3,8 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "auto-lora"
-version = "0.1.0"
+name = "ellora"
+version = "0.2.9"
 description = "Automated Hyperparameter Optimization Platform for Efficient LLM Fine-Tuning"
 readme = "README.md"
 license = {text = "MIT"}
@@ -64,14 +64,14 @@ wandb = [
 ]
 
 [project.scripts]
-auto-lora = "auto_lora.cli.app:cli"
+ellora = "ellora.cli.app:cli"
 
 [project.urls]
-Homepage = "https://github.com/shrey1720/auto-lora"
-Repository = "https://github.com/shrey1720/auto-lora"
+Homepage = "https://github.com/shrey1720/ellora"
+Repository = "https://github.com/shrey1720/ellora"
 
 [tool.setuptools.packages.find]
-include = ["auto_lora*"]
+include = ["ellora*"]
 
 [tool.ruff]
 target-version = "py310"
