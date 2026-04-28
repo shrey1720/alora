@@ -1,1 +1,1 @@
-"""Ellora test suite."""
+"""Adyft test suite."""

@@ -2,8 +2,8 @@
 
 import pytest
 from click.testing import CliRunner
-from ellora import __version__
-from ellora.cli.app import cli
+from adyft import __version__
+from adyft.cli.app import cli
 
 runner = CliRunner()
 
@@ -17,7 +17,7 @@ class TestCLI:
     def test_help(self):
         result = runner.invoke(cli, ["--help"])
         assert result.exit_code == 0
-        assert "Ellora" in result.output
+        assert "Adyft" in result.output
 
     def test_doctor(self):
         result = runner.invoke(cli, ["doctor"])
@@ -33,7 +33,7 @@ class TestCLI:
             assert Path("logs").exists()
             assert Path("datasets").exists()
             assert Path("configs").exists()
-            assert Path("ellora.db").exists()
+            assert Path("adyft.db").exists()
 
     def test_runs_list_empty(self, tmp_path):
         with runner.isolated_filesystem(temp_dir=tmp_path):

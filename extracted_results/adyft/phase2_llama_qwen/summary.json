@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20260427_204759_20942d",
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "dataset": "medalpaca/medical_meadow_medical_flashcards",
+  "strategy": "lora",
+  "best_trial": 1,
+  "best_score": 0.7689,
+  "best_val_loss": 1.0621083974838257,
+  "total_trials": 3,
+  "completed_trials": 3,
+  "total_runtime_seconds": 786.6878099441528,
+  "best_config": {
+    "rank": 64,
+    "alpha": 128,
+    "dropout": 0.05495427649405375,
+    "learning_rate": 5.954553793888986e-05,
+    "batch_size": 1,
+    "epochs": 1,
+    "warmup_ratio": 0.06075448519014384,
+    "target_modules": [
+      "q_proj",
+      "k_proj"
+    ]
+  },
+  "adapter_path": "outputs/run_20260427_204759_20942d/trial_001/adapter"
+}

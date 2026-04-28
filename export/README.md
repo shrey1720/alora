@@ -1,6 +1,6 @@
 # LoRA Adapter — TinyLlama/TinyLlama-1.1B-Chat-v1.0
 
-Trained with Ellora.
+Trained with Adyft.
 
 ## Details
 - **Base Model**: TinyLlama/TinyLlama-1.1B-Chat-v1.0

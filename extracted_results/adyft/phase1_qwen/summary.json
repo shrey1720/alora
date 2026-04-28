@@ -1,0 +1,31 @@
+{
+  "run_id": "run_20260427_191623_52e3a6",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "dataset": "medalpaca/medical_meadow_medical_flashcards",
+  "strategy": "lora",
+  "best_trial": 0,
+  "best_score": 0.7715,
+  "best_val_loss": 0.9080848097801208,
+  "total_trials": 3,
+  "completed_trials": 3,
+  "total_runtime_seconds": 606.885443687439,
+  "best_config": {
+    "rank": 64,
+    "alpha": 128,
+    "dropout": 0.1027244607877295,
+    "learning_rate": 6.562795547092703e-05,
+    "batch_size": 4,
+    "epochs": 1,
+    "warmup_ratio": 0.03980442553304314,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "adapter_path": "outputs/run_20260427_191623_52e3a6/trial_000/adapter"
+}

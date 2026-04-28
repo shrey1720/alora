@@ -1,5 +1,5 @@
-# Ellora Configuration
-# See: ellora train --help for all options
+# Adyft Configuration
+# See: adyft train --help for all options
 
 # Model settings
 model_name: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
@@ -23,4 +23,4 @@ seed: 42
 
 # Optional integrations
 # use_wandb: false
-# wandb_project: "ellora"
+# wandb_project: "adyft"

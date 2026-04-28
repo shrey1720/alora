@@ -1,0 +1,15 @@
+{
+  "rank": 16,
+  "alpha": 16,
+  "dropout": 0.08227348788540456,
+  "learning_rate": 0.00035041431461460646,
+  "batch_size": 4,
+  "epochs": 3,
+  "warmup_ratio": 0.020484909029779508,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ]
+}

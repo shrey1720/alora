@@ -1,0 +1,26 @@
+{
+  "run_id": "run_20260427_195644_dd530f",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "dataset": "yahma/alpaca-cleaned",
+  "strategy": "lora",
+  "best_trial": 1,
+  "best_score": 0.7469,
+  "best_val_loss": 1.4039226770401,
+  "total_trials": 10,
+  "completed_trials": 9,
+  "total_runtime_seconds": 2775.3330414295197,
+  "best_config": {
+    "rank": 64,
+    "alpha": 128,
+    "dropout": 0.05495427649405375,
+    "learning_rate": 5.954553793888986e-05,
+    "batch_size": 1,
+    "epochs": 1,
+    "warmup_ratio": 0.06075448519014384,
+    "target_modules": [
+      "q_proj",
+      "k_proj"
+    ]
+  },
+  "adapter_path": "outputs/run_20260427_195644_dd530f/trial_001/adapter"
+}

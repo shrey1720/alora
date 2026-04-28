@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-from ellora.cli.train import _find_latest_checkpoint_dir
+from adyft.cli.train import _find_latest_checkpoint_dir
 
 
 def test_find_latest_checkpoint_dir_returns_highest_step(tmp_path: Path) -> None:

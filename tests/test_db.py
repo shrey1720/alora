@@ -2,7 +2,7 @@
 
 import pytest
 from pathlib import Path
-from ellora.db.store import RunStore
+from adyft.db.store import RunStore
 
 
 @pytest.fixture

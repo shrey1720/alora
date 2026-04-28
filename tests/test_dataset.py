@@ -6,10 +6,10 @@ from pathlib import Path
 
 import pytest
 
-from ellora.core.config import DatasetFormat, DatasetReport
-from ellora.dataset.loader import detect_format, load_dataset, get_dataset_columns
-from ellora.dataset.validator import validate_dataset
-from ellora.dataset.formatter import format_for_training, split_dataset
+from adyft.core.config import DatasetFormat, DatasetReport
+from adyft.dataset.loader import detect_format, load_dataset, get_dataset_columns
+from adyft.dataset.validator import validate_dataset
+from adyft.dataset.formatter import format_for_training, split_dataset
 
 
 # ─── Fixtures ────────────────────────────────────────────────────

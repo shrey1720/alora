@@ -1,8 +1,8 @@
 """Tests for tuner search space."""
 
 import pytest
-from ellora.core.config import HardwareProfile, SearchSpaceConfig
-from ellora.tuner.search_space import build_search_space
+from adyft.core.config import HardwareProfile, SearchSpaceConfig
+from adyft.tuner.search_space import build_search_space
 
 
 class TestBuildSearchSpace:

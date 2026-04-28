@@ -2,8 +2,8 @@
 
 import optuna
 
-from ellora.core.config import TrialResult
-from ellora.tuner.engine import _sync_trial_results_from_study
+from adyft.core.config import TrialResult
+from adyft.tuner.engine import _sync_trial_results_from_study
 
 
 def test_sync_trial_results_adds_missing_trials() -> None:

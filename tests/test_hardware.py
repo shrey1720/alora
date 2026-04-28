@@ -1,8 +1,8 @@
 """Tests for hardware analyzer."""
 
 import pytest
-from ellora.core.config import HardwareProfile, TrainingStrategy
-from ellora.hardware.analyzer import (
+from adyft.core.config import HardwareProfile, TrainingStrategy
+from adyft.hardware.analyzer import (
     check_system_health,
     detect_hardware,
     estimate_memory,

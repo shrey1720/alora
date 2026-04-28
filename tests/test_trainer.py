@@ -1,7 +1,7 @@
 """Tests for trainer safety helpers."""
 
-from ellora.core.config import TrainingStrategy
-from ellora.trainer import lora_trainer
+from adyft.core.config import TrainingStrategy
+from adyft.trainer import lora_trainer
 
 
 class _FakeParam:

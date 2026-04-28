@@ -1,4 +1,4 @@
-# Ellora Default Configuration
+# Adyft Default Configuration
 # This file serves as a template for project-level configurations.
 
 # Model settings
@@ -35,4 +35,4 @@ verbose: false
 
 # Experiment Tracking
 use_wandb: false
-wandb_project: "ellora"
+wandb_project: "adyft"

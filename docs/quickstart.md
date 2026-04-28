@@ -1,6 +1,6 @@
 # Quickstart Guide
 
-This guide will help you get up and running with **Ellora** in just a few minutes.
+This guide will help you get up and running with **Adyft** in just a few minutes.
 
 ## 1. Prerequisites
 
@@ -13,8 +13,8 @@ This guide will help you get up and running with **Ellora** in just a few minute
 Clone the repository and install in editable mode:
 
 ```bash
-git clone https://github.com/shrey1720/ellora.git
-cd ellora
+git clone https://github.com/shrey1720/adyft.git
+cd adyft
 pip install -e ".[dev]"
 ```
 
@@ -23,14 +23,14 @@ If you have an NVIDIA GPU, install **Unsloth** to get 2x–5x faster training an
 ```bash
 pip install unsloth xformers
 ```
-Ellora will automatically detect Unsloth and use it for supported models (Llama, Mistral, Gemma, Phi, etc.).
+Adyft will automatically detect Unsloth and use it for supported models (Llama, Mistral, Gemma, Phi, etc.).
 
 ## 3. System Check
 
 Run the `doctor` command to ensure your environment is correctly configured:
 
 ```bash
-ellora doctor
+adyft doctor
 ```
 
 This will check your GPU, VRAM, and all required dependencies.
@@ -40,7 +40,7 @@ This will check your GPU, VRAM, and all required dependencies.
 Initialize the local project structure:
 
 ```bash
-ellora init
+adyft init
 ```
 
 This creates the following directories and files:
@@ -48,7 +48,7 @@ This creates the following directories and files:
 - `outputs/`: Training artifacts will be saved here.
 - `logs/`: System and run logs.
 - `configs/`: Default configuration files.
-- `ellora.db`: SQLite database for tracking runs.
+- `adyft.db`: SQLite database for tracking runs.
 
 ## 5. Prepare Your Dataset
 
@@ -69,7 +69,7 @@ Place a JSON or JSONL file in the `datasets/` folder. The simplest format is the
 Launch the automated tuning and training process:
 
 ```bash
-ellora train --model TinyLlama/TinyLlama-1.1B-Chat-v1.0 --data datasets/your_data.json --max-trials 5
+adyft train --model TinyLlama/TinyLlama-1.1B-Chat-v1.0 --data datasets/your_data.json --max-trials 5
 ```
 
 ### Key Parameters:
@@ -83,21 +83,21 @@ ellora train --model TinyLlama/TinyLlama-1.1B-Chat-v1.0 --data datasets/your_dat
 
 List all runs:
 ```bash
-ellora runs list
+adyft runs list
 ```
 
 Show details for a specific run:
 ```bash
-ellora runs show <run_id>
+adyft runs show <run_id>
 ```
 
 Generate a visual HTML report:
 ```bash
-ellora report --run <run_id>
+adyft report --run <run_id>
 ```
 
 ```bash
-ellora export --run <run_id> --output ./my_final_adapter
+adyft export --run <run_id> --output ./my_final_adapter
 ```
 
 ## 9. Scientific Benchmarking
@@ -105,10 +105,10 @@ To validate your model for academic or professional use, run the scientific benc
 
 ```bash
 # Basic performance check (TPS, VRAM)
-ellora benchmark --run <run_id>
+adyft benchmark --run <run_id>
 
 # Accuracy check (ROUGE-L) against gold references
-ellora benchmark --run <run_id> --references ground_truth.txt
+adyft benchmark --run <run_id> --references ground_truth.txt
 ```
 
 This generates a **Technical Profile** dashboard showing:
